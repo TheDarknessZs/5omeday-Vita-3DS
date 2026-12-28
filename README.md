@@ -1,4 +1,4 @@
-![5omeday](banner.jpg)
+<img width="460" height="215" alt="header" src="https://github.com/user-attachments/assets/cbac0f0c-a870-42ea-97c0-496724c88ec2" />
 
 # 5omeday for PS Vita and Nintendo 3DS (unofficial fan port)
 
@@ -43,7 +43,7 @@ You need your own Steam copy of the game.
 
 ### Install the CIA with FBI
 1. Copy `5omeday.cia` to your SD card.
-2. Open **FBI** and select **SD**.
+2. Open **FBI**/**3dsDL** and select **SD**.
 3. Find `5omeday.cia`, press A and choose **Install CIA**.
 4. Go back to the HOME Menu and open 5omeday.
 
