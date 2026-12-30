@@ -1,4 +1,4 @@
-<img width="460" height="215" alt="header" src="https://github.com/user-attachments/assets/cbac0f0c-a870-42ea-97c0-496724c88ec2" />
+![5omeday](banner.jpg)
 
 # 5omeday for PS Vita and Nintendo 3DS (unofficial fan port)
 
@@ -18,6 +18,12 @@ You need your own Steam copy of the game.
 1. Download and extract `5omeday_PSVita.zip`.
 2. Run `build_exe.bat`, then run `dist\5omedayVitaInstaller.exe`.
 3. Copy `5omeday.vpk` (created next to the installer) to your Vita and install it with VitaShell.
+
+### Achievement icons (optional)
+Sign in to Steam in your browser, open
+`https://steamcommunity.com/my/stats/3030980/?tab=achievements&l=english`,
+zoom out to 25%, scroll to the bottom and save the page (Ctrl+S, "Webpage, Complete")
+next to the installer before running it. Never upload that page: it has your account data.
 
 ### Controls
 | Action | Touch | Buttons |
@@ -43,7 +49,7 @@ You need your own Steam copy of the game.
 
 ### Install the CIA with FBI
 1. Copy `5omeday.cia` to your SD card.
-2. Open **FBI**/**3dsDL** and select **SD**.
+2. Open **FBI** and select **SD**.
 3. Find `5omeday.cia`, press A and choose **Install CIA**.
 4. Go back to the HOME Menu and open 5omeday.
 
